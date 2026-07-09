@@ -224,7 +224,8 @@ h2 {
   letter-spacing: 0;
 }
 
-h3 {
+h3,
+h4 {
   margin-bottom: 10px;
   font-size: 1.18rem;
   line-height: 1.25;
@@ -234,7 +235,8 @@ h3 {
 .section-heading p,
 .project-card p,
 .skill-grid p,
-.credential-grid p,
+.education-grid p,
+.certification-grid p,
 .contact-section p {
   color: var(--muted);
 }
@@ -712,7 +714,8 @@ h3 {
 
 .project-card,
 .skill-grid article,
-.credential-grid article {
+.education-grid article,
+.certification-grid article {
   position: relative;
   overflow: hidden;
   padding: 26px;
@@ -733,7 +736,8 @@ h3 {
 
 .project-card:hover,
 .skill-grid article:hover,
-.credential-grid article:hover {
+.education-grid article:hover,
+.certification-grid article:hover {
   transform: translateY(-4px);
   border-color: rgba(18, 184, 166, 0.42);
   box-shadow: var(--shadow);
@@ -782,6 +786,71 @@ h3 {
   list-style: none;
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.project-demo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 14px;
+  color: white;
+  background: linear-gradient(135deg, var(--ink), var(--teal-dark));
+  border: 1px solid rgba(8, 118, 110, 0.16);
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(8, 118, 110, 0.18);
+  font-size: 0.86rem;
+  font-weight: 850;
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.project-demo-link::after {
+  width: 17px;
+  height: 17px;
+  margin-left: 9px;
+  content: "";
+  background:
+    linear-gradient(45deg, transparent 46%, white 46% 58%, transparent 58%) right 2px top 3px / 10px 10px no-repeat,
+    linear-gradient(white, white) right 3px top 3px / 8px 2px no-repeat,
+    linear-gradient(white, white) right 3px top 3px / 2px 8px no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+}
+
+.project-demo-link:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, var(--teal-dark), #0c9487);
+  box-shadow: 0 16px 30px rgba(8, 118, 110, 0.24);
+}
+
+.project-demo-link.secondary {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.8);
+  border-color: rgba(8, 17, 31, 0.1);
+  box-shadow: none;
+}
+
+.project-demo-link.secondary::after {
+  background:
+    linear-gradient(45deg, transparent 46%, var(--teal-dark) 46% 58%, transparent 58%) right 2px top 3px / 10px 10px no-repeat,
+    linear-gradient(var(--teal-dark), var(--teal-dark)) right 3px top 3px / 8px 2px no-repeat,
+    linear-gradient(var(--teal-dark), var(--teal-dark)) right 3px top 3px / 2px 8px no-repeat;
+  border-color: rgba(8, 118, 110, 0.24);
+}
+
+.project-demo-link.secondary:hover {
+  color: var(--teal-dark);
+  background: #ffffff;
+  border-color: rgba(18, 184, 166, 0.36);
+  box-shadow: var(--shadow-soft);
+}
+
 .project-foot {
   display: flex;
   flex-wrap: wrap;
@@ -825,20 +894,68 @@ h3 {
 }
 
 .skill-grid,
-.credential-grid {
+.education-grid,
+.certification-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
+.skill-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.education-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.certification-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .skill-grid article,
-.credential-grid article {
+.education-grid article,
+.certification-grid article {
+  display: flex;
+  flex-direction: column;
   min-height: 158px;
 }
 
 .skill-grid article:nth-child(2),
-.credential-grid article:nth-child(4) {
+.education-grid article:nth-child(2) {
   border-top: 5px solid var(--amber);
+}
+
+.credential-groups {
+  display: grid;
+  gap: 28px;
+}
+
+.credential-group {
+  display: grid;
+  gap: 14px;
+}
+
+.credential-group > h3 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.certification-grid .certificate-card {
+  border-top: 5px solid var(--amber);
+}
+
+.credential-link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 18px;
+  color: var(--teal-dark);
+  font-size: 0.86rem;
+  font-weight: 850;
+  text-decoration: none;
+}
+
+.credential-link:hover {
+  color: var(--ink);
 }
 
 .skill-grid article:nth-child(3) {
@@ -873,7 +990,8 @@ h3 {
 }
 
 .timeline span,
-.credential-grid span {
+.education-grid span,
+.certification-grid span {
   display: block;
   margin-bottom: 12px;
   color: var(--amber);
@@ -1344,7 +1462,8 @@ h3 {
   .project-grid,
   .skill-grid,
   .timeline,
-  .credential-grid {
+  .education-grid,
+  .certification-grid {
     grid-template-columns: 1fr;
   }
 
