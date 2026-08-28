@@ -1,661 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio of Johnson Johny, BCA graduate and full-stack web developer working with React, FastAPI, PHP, MySQL, and data dashboards."
-    />
-    <title>Johnson Johny | Full-Stack Developer</title>
+    <meta name="description" content="Johnson Johny is a Python full-stack developer based in Kerala, India." />
+    <title>Johnson Johny | Full-stack Developer</title>
     <link rel="icon" type="image/svg+xml" href="assets/domain-logo.svg" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Johnson Johny home">
-        <span>JJ</span>
-        <strong>Johnson Johny</strong>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="site-nav" aria-label="Primary navigation">
+    <header class="header container">
+      <a class="logo" href="#home" aria-label="Johnson Johny home">JJ<span>.</span></a>
+      <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="navigation" aria-label="Primary navigation">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#leadership">Leadership</a>
-        <a href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
       </nav>
     </header>
 
     <main id="home">
-      <section class="hero section-pad">
+      <section class="hero container">
         <div class="hero-copy">
-          <p class="status-pill"><span></span> Available for developer roles</p>
-          <p class="eyebrow">BCA Graduate - Full-Stack Developer</p>
-          <h1>Full-stack developer crafting reliable web apps, dashboards, and workflows.</h1>
-          <p class="hero-text">
-            I am Johnson Johny, a developer from Kottayam, Kerala with hands-on experience in
-            React, FastAPI, PHP, MySQL, JavaScript, AJAX, REST APIs, authentication, and data
-            visualization.
-          </p>
+          <p class="availability"><span></span> Available for opportunities</p>
+          <h1>From rough ideas<br />to <em>real products.</em></h1>
+          <p class="intro">I am Johnson Johny, a full-stack developer building clear, useful applications for people and the teams behind them.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#projects">View Projects</a>
-            <a
-              class="button secondary"
-              href="assets/Johnson_Johny_Resume.pdf"
-              target="_blank"
-              rel="noopener"
-            >
-              View Resume
-            </a>
-            <a class="button secondary" href="assets/Johnson_Johny_Resume.pdf" download>
-              Download Resume
-            </a>
-          </div>
-          <div class="hero-links" aria-label="Profile links">
-            <a href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer">
-              <span>GitHub</span>
-            </a>
-            <a href="https://linkedin.com/in/johnson-johny104" target="_blank" rel="noreferrer">
-              <span>LinkedIn</span>
-            </a>
-            <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=johnsonjohnym5@gmail.com"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>Email</span>
-            </a>
-          </div>
-          <div class="hero-proof" aria-label="Developer strengths">
-            <div>
-              <strong>Full-stack</strong>
-              <span>React, FastAPI, PHP</span>
-            </div>
-            <div>
-              <strong>Workflow-first</strong>
-              <span>Dashboards, reviews, reports</span>
-            </div>
-            <div>
-              <strong>Leadership</strong>
-              <span>Campus and tech communities</span>
-            </div>
+            <a class="button button-dark" href="#projects">View my work <span>↓</span></a>
+            <a class="text-button" href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">Download resume <span>↗</span></a>
           </div>
         </div>
-        <div class="hero-media" aria-label="Johnson Johny profile visual">
-          <div class="profile-photo">
-            <img
-              src="assets/profile-photo.jpeg"
-              alt="Johnson Johny"
-              data-profile-photo
-            />
-            <span aria-hidden="true">JJ</span>
-          </div>
-          <div class="personal-details" aria-label="Personal details">
-            <h2>Johnson Johny</h2>
-            <p>BCA Graduate</p>
-            <dl>
-              <div>
-                <dt>Location</dt>
-                <dd>Poonjar, Kottayam, Kerala</dd>
-              </div>
-              <div>
-                <dt>Email</dt>
-                <dd>
-                  <a
-                    href="https://mail.google.com/mail/?view=cm&fs=1&to=johnsonjohnym5@gmail.com"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    johnsonjohnym5@gmail.com
-                  </a>
-                </dd>
-              </div>
-              <div>
-                <dt>Phone</dt>
-                <dd><a href="tel:+918078242163">+91 80782 42163</a></dd>
-              </div>
-              <div>
-                <dt>Degree</dt>
-                <dd>BCA, St. George's College Aruvithura</dd>
-              </div>
-            </dl>
-            <div class="profile-actions">
-              <a href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">
-                View Resume
-              </a>
-              <a href="#contact">Hire Me</a>
-            </div>
-          </div>
-          <div class="hero-overlay">
-            <div class="hero-tech-panel" aria-label="Core technologies">
-              <span>React</span>
-              <span>FastAPI</span>
-              <span>PHP</span>
-              <span>MySQL</span>
-            </div>
-            <div class="hero-card">
-              <small>Current focus</small>
-              <strong>Full-stack web development</strong>
-              <p>React interfaces, FastAPI/PHP backends, MySQL schemas, and useful admin dashboards.</p>
-            </div>
+        <div class="hero-image-wrap">
+          <div class="image-label">Johnson Johny<br /><span>Full-stack developer</span></div>
+          <div class="hero-image"><img src="assets/profile-photo.jpeg" alt="Johnson Johny" /></div>
+          <div class="image-index">01 / 01</div>
+        </div>
+        <div class="hero-footer"><span>Kerala, India</span><span>React / FastAPI / MySQL</span><a href="#about">Scroll to explore <b>↓</b></a></div>
+      </section>
+
+      <section id="about" class="about container section">
+        <div class="eyebrow"><span>01</span> About me</div>
+        <div class="about-layout">
+          <h2>I make digital work feel <em>straightforward.</em></h2>
+          <div class="about-text">
+            <p>I am a BCA graduate and Python full-stack developer from Kottayam, Kerala. I focus on software that removes friction: clear interfaces, reliable APIs, and organised data.</p>
+            <p>I work with React, FastAPI, PHP, and MySQL to carry an idea from a first screen through to a complete, usable workflow.</p>
+            <a class="inline-link" href="#contact">Let's work together <span>↗</span></a>
           </div>
         </div>
       </section>
 
-      <section class="stats-bar" aria-label="Profile highlights">
-        <div>
-          <strong>3</strong>
-          <span>Major academic projects</span>
+      <section id="projects" class="projects section">
+        <div class="container"><div class="eyebrow"><span>02</span> Selected work</div><div class="section-heading"><h2>Useful by design.<br /><em>Built to last.</em></h2><p>End-to-end applications shaped around the tasks people need to finish every day.</p></div></div>
+        <div class="project-showcase container">
+          <article class="featured-project reveal">
+            <div class="featured-copy">
+              <span class="project-count">Featured project / 01</span>
+              <h2>JournalFlow</h2>
+              <p class="featured-subtitle">Journal Paper Management System</p>
+              <p class="featured-description">A complete editorial workspace built for paper submissions, reviewer coordination, decisions, and a clear view of every step in the publishing process.</p>
+              <div class="project-tags"><span>React</span><span>FastAPI</span><span>MySQL</span><span>Role-based access</span></div>
+              <div class="featured-actions"><a href="https://jpms-alpha.vercel.app?_vercel_share=rhQfmqu1v3y1ACj1kehrMEA9EOGv19op" target="_blank" rel="noreferrer">Open live project <b>&nearr;</b></a><a href="https://github.com/johnsonjohny/JPMS" target="_blank" rel="noreferrer">View source <b>&nearr;</b></a></div>
+            </div>
+            <div class="featured-image"><img src="assets/journalflow.png" alt="JournalFlow project dashboard" /><span>JournalFlow / editorial workspace</span></div>
+          </article>
+          <div class="secondary-projects">
+            <article class="secondary-project reveal"><div class="secondary-top"><span>02</span><span>PHP / MySQL / AJAX</span></div><div class="secondary-art food-art"><span>Food, where you are.</span><i></i><i></i></div><p class="project-kind">Mini project</p><h3>Train Food Delivery Management System</h3><p>Route-aware food ordering for train passengers, vendors, and administrators.</p><ul><li>Orders</li><li>Vendors</li><li>Tracking</li></ul></article>
+            <article class="secondary-project reveal"><div class="secondary-top"><span>03</span><span>PHP / Chart.js</span></div><div class="secondary-art retention-art"><strong>92.4<small>%</small></strong><div><i></i><i></i><i></i><i></i><i></i></div></div><p class="project-kind">Micro project</p><h3>School Retention Rate Analysis</h3><p>A clear visual dashboard for comparing education retention data.</p><ul><li>Charts</li><li>Filters</li><li>Reports</li></ul></article>
+          </div>
         </div>
-        <div>
-          <strong>2026</strong>
-          <span>BCA completed</span>
-        </div>
-        <div>
-          <strong>7+</strong>
-          <span>Leadership roles</span>
+        <div class="project-list container">
+          <article class="project-card feature reveal">
+            <div class="project-meta"><span>01</span><span>React / FastAPI</span></div>
+            <div class="project-main"><div><p class="project-kind">Main project</p><h3>Journal Paper<br />Management System</h3><p>One shared place for authors, reviewers, and editors to submit papers, manage reviews, make decisions, and track progress.</p><ul><li>Role-based access</li><li>Review workflow</li><li>Analytics</li></ul></div><div class="project-actions"><a href="https://jpms-alpha.vercel.app?_vercel_share=rhQfmqu1v3y1ACj1kehrMEA9EOGv19op" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/johnsonjohny/JPMS" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+            <div class="project-preview journalflow-preview"><img src="assets/journalflow.png" alt="JournalFlow dashboard preview" /></div>
+          </article>
+          <article class="project-card reveal"><div class="project-meta"><span>02</span><span>PHP / MySQL / AJAX</span></div><div class="project-main"><div><p class="project-kind">Mini project</p><h3>Train Food Delivery<br />Management System</h3><p>A practical ordering flow that helps passengers find food vendors along their train route.</p><ul><li>Order tracking</li><li>Vendor portal</li><li>Admin panel</li></ul></div></div><div class="project-preview train-preview"><span>Food delivery<br />for the journey.</span><div class="train-track"></div></div></article>
+          <article class="project-card reveal"><div class="project-meta"><span>03</span><span>PHP / Chart.js</span></div><div class="project-main"><div><p class="project-kind">Micro project</p><h3>School Retention<br />Rate Analysis</h3><p>A filterable dashboard for analysing school retention across regions, levels, and demographics.</p><ul><li>Data visualisation</li><li>Dynamic filters</li><li>Reports</li></ul></div></div><div class="project-preview data-preview"><span>92.4%</span><div><i></i><i></i><i></i><i></i><i></i></div></div></article>
         </div>
       </section>
 
-      <section id="about" class="section-pad about-section">
-        <div class="section-heading">
-          <p class="eyebrow">About Me</p>
-          <h2>Full-stack foundations backed by shipped projects, Python coursework, and leadership.</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-copy">
-            <p>
-              I'm a BCA graduate and full-stack developer from Kottayam, Kerala, who has
-              independently designed and shipped three end-to-end web applications, from interface
-              to API to database schema. My strongest experience is in React and PHP/FastAPI
-              backends with MySQL, and I've built on that foundation with hands-on Python
-              coursework, including Programming for Everybody, Python Data Structures, and
-              Programming in Python through University of Michigan and Meta on Coursera. Outside of
-              code, five campus leadership roles have sharpened how I communicate, coordinate
-              across teams, and follow through on commitments.
-            </p>
-          </div>
-          <aside class="career-goal" aria-labelledby="career-goal-title">
-            <span>Career Goal</span>
-            <h3 id="career-goal-title">Grow into a thoughtful full-stack software engineer.</h3>
-            <p>
-              I am looking for a developer role where I can contribute to production applications,
-              learn from an experienced team, and keep improving my skills in scalable backend
-              systems, polished frontend experiences, and reliable software delivery.
-            </p>
-            <a class="text-link" href="#contact">Let's work together</a>
-          </aside>
+      <section id="skills" class="skills container section">
+        <div class="eyebrow"><span>03</span> Expertise</div>
+        <div class="skills-layout"><div><h2>The full picture,<br /><em>considered.</em></h2><p>I work across the product stack to make experiences consistent, understandable, and technically sound.</p></div><div class="skill-groups reveal"><article><span>01</span><h3>Frontend</h3><p>React.js, JavaScript, HTML5, CSS3, AJAX</p></article><article><span>02</span><h3>Backend</h3><p>Python, FastAPI, PHP, REST APIs, authentication</p></article><article><span>03</span><h3>Database and tools</h3><p>MySQL, Git, GitHub, VS Code, database design</p></article><article><span>04</span><h3>Strengths</h3><p>Problem solving, data visualisation, OOP, leadership</p></article></div></div>
+      </section>
+
+      <section class="experience"><div class="container"><div class="eyebrow"><span>04</span> Experience and education</div><div class="experience-grid"><div class="experience-intro"><h2>Always learning,<br /><em>always building.</em></h2><a class="inline-link" href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">View complete resume <span>↗</span></a></div><div class="experience-list reveal"><article><span>2026 - present</span><h3>Python Full-stack Developer Intern</h3><p>SMEC Technologies · Ernakulam, Kerala</p></article><article><span>2023 - 2026</span><h3>Bachelor of Computer Applications</h3><p>St. George's College, Aruvithura</p></article></div></div></div></section>
+
+      <section id="leadership" class="leadership"><div class="container"><div class="leadership-heading"><div class="eyebrow"><span>05</span> Leadership</div><h2>Leading with<br /><em>curiosity and care.</em></h2><p>Community work has taught me how to listen, organise, and bring people together around a shared goal.</p></div><div class="leadership-list reveal"><article><span>2025 - 2026</span><div><h3>Department Association President</h3><p>Represented students, coordinated departmental initiatives, and created opportunities for participation.</p></div><b>01</b></article><article><span>2025 - 2026</span><div><h3>College Union General Secretary</h3><p>Worked across student groups to support campus events, communication, and collective action.</p></div><b>02</b></article><article><span>2025 - 2026</span><div><h3>Mulearn Campus Lead</h3><p>Helped grow a peer-learning community focused on technology, skills, and career development.</p></div><b>03</b></article><article><span>2024 - 2025</span><div><h3>GDG Co-Design Lead</h3><p>Contributed to visual communication and community experiences for Google Developer Groups activities.</p></div><b>04</b></article><article><span>2023 - 2026</span><div><h3>NCC Cadet and IIC Member</h3><p>Developed discipline, teamwork, and an active interest in innovation beyond the classroom.</p></div><b>05</b></article></div></div></section>
+
+      <section id="certificates" class="certificates container section">
+        <div class="eyebrow"><span>06</span> Certifications</div>
+        <div class="certificates-heading"><h2>Learning with<br /><em>intention.</em></h2><p>Courses and practical programs that continue to strengthen my development foundations.</p></div>
+        <div class="certificate-grid reveal">
+          <a href="assets/certificates/deloitte.pdf" target="_blank" rel="noopener"><span>01</span><p>Deloitte</p><h3>Technology Job Simulation</h3><small>Forage · 2026</small><b>View ↗</b></a>
+          <a href="assets/certificates/introduction-to-front-end-development.pdf" target="_blank" rel="noopener"><span>02</span><p>Meta</p><h3>Introduction to Front-End Development</h3><small>Coursera · 2025</small><b>View ↗</b></a>
+          <a href="assets/certificates/programming-in-python.pdf" target="_blank" rel="noopener"><span>03</span><p>Meta</p><h3>Programming in Python</h3><small>Coursera · 2025</small><b>View ↗</b></a>
+          <a href="assets/certificates/python-data-structures.pdf" target="_blank" rel="noopener"><span>04</span><p>University of Michigan</p><h3>Python Data Structures</h3><small>Coursera · 2025</small><b>View ↗</b></a>
+          <a href="assets/certificates/programming-for-everybody-python.pdf" target="_blank" rel="noopener"><span>05</span><p>University of Michigan</p><h3>Programming for Everybody</h3><small>Coursera · 2025</small><b>View ↗</b></a>
+          <a href="assets/certificates/nptel-modern-cpp.pdf" target="_blank" rel="noopener"><span>06</span><p>NPTEL</p><h3>Modern C++</h3><small>SWAYAM · 2024</small><b>View ↗</b></a>
         </div>
       </section>
 
-      <section id="experience" class="section-pad experience-section">
-        <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2>Building full-stack skills in a professional development environment</h2>
-        </div>
-        <article class="experience-card">
-          <div class="experience-logo" aria-label="SMEC Technologies logo">
-            <span>SMEC</span>
-          </div>
-          <div class="experience-content">
-            <div class="experience-topline">
-              <span>Internship</span>
-              <span>Aug 2026 - Present</span>
-            </div>
-            <h3>Python Fullstack Developer - Intern</h3>
-            <p class="experience-company">SMEC Technologies</p>
-            <p>
-              Working on full-stack development with Python, frontend interfaces, backend logic,
-              and practical application workflows in an on-site internship role.
-            </p>
-            <div class="experience-meta" aria-label="Experience details">
-              <span>Ernakulam, Kerala, India</span>
-              <span>On-site</span>
-              <span>1 mo</span>
-            </div>
-            <a
-              class="credential-link"
-              href="https://www.linkedin.com/in/johnson-johny104"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View on LinkedIn
-            </a>
-          </div>
-        </article>
-      </section>
-
-      <section id="projects" class="section-pad">
-        <div class="section-heading">
-          <p class="eyebrow">Selected Work</p>
-          <h2>Projects focused on real workflows</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card feature-card">
-            <span class="card-index">01</span>
-            <div class="project-topline">
-              <span>Main Project</span>
-              <span>React - FastAPI</span>
-            </div>
-            <h3>Journal Paper Management System</h3>
-            <p>
-              End-to-end journal workflow platform for authors, reviewers, and editors, with paper
-              submission, PDF handling, reviewer invitations, review feedback, decision history,
-              admin dashboards, analytics, and AI-powered paper summarization.
-            </p>
-            <ul class="tag-list">
-              <li>Authentication</li>
-              <li>FastAPI</li>
-              <li>React dashboards</li>
-              <li>PDF workflow</li>
-              <li>Review workflow</li>
-            </ul>
-            <div class="project-actions">
-              <a
-                class="project-demo-link"
-                href="https://jpms-alpha.vercel.app?_vercel_share=rhQfmqu1v3y1ACj1kehrMEA9EOGv19op"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the live demo of Journal Paper Management System"
-              >
-                Live Demo
-              </a>
-              <a
-                class="project-demo-link secondary"
-                href="https://github.com/johnsonjohny/JPMS"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the GitHub repository for Journal Paper Management System"
-              >
-                GitHub Repo
-              </a>
-            </div>
-            <div class="project-foot">
-              <span>Authors</span>
-              <span>Reviewers</span>
-              <span>Editors</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <span class="card-index">02</span>
-            <div class="project-topline">
-              <span>Mini Project</span>
-              <span>PHP - MySQL - AJAX</span>
-            </div>
-            <h3>Train Food Delivery Management System</h3>
-            <p>
-              PHP and MySQL ordering system for train passengers, built around route-based food
-              ordering, vendor menus, order status tracking, and an admin panel for monitoring
-              vendors, passengers, routes, and orders.
-            </p>
-            <ul class="tag-list">
-              <li>Order tracking</li>
-              <li>Vendor modules</li>
-              <li>MySQL schema</li>
-              <li>Admin panel</li>
-            </ul>
-            <div class="project-foot">
-              <span>Passengers</span>
-              <span>Vendors</span>
-              <span>Routes</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <span class="card-index">03</span>
-            <div class="project-topline">
-              <span>Micro Project</span>
-              <span>PHP - Chart.js</span>
-            </div>
-            <h3>School Retention Rate Analysis</h3>
-            <p>
-              Data dashboard for analyzing school retention patterns across education levels,
-              gender, and regional categories, with dynamic filters, Chart.js visualizations, and
-              report-style views for easier comparison.
-            </p>
-            <ul class="tag-list">
-              <li>Data visualization</li>
-              <li>Dynamic filters</li>
-              <li>Chart.js</li>
-              <li>Reports</li>
-            </ul>
-            <div class="project-foot">
-              <span>Analytics</span>
-              <span>Filters</span>
-              <span>Planning</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="skills" class="section-pad split-section">
-        <div class="section-heading sticky-heading">
-          <p class="eyebrow">Technical Skills</p>
-          <h2>Comfortable across frontend, backend, and databases</h2>
-          <p>
-            I like building end-to-end features: clean interfaces, practical APIs, database-backed
-            workflows, and dashboards that make the data easier to understand.
-          </p>
-        </div>
-        <div class="skill-grid">
-          <article>
-            <h3>Languages</h3>
-            <p>Python, PHP, C, C++, JavaScript</p>
-          </article>
-          <article>
-            <h3>Frontend</h3>
-            <p>HTML5, CSS3, React.js, AJAX</p>
-          </article>
-          <article>
-            <h3>Backend</h3>
-            <p>Python, PHP, FastAPI, REST APIs, authentication</p>
-          </article>
-          <article>
-            <h3>Database & Tools</h3>
-            <p>MySQL, database design, Git, GitHub, Visual Studio Code</p>
-          </article>
-          <article>
-            <h3>Core Strengths</h3>
-            <p>OOP, problem solving, full-stack development, data visualization</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="leadership" class="section-pad">
-        <div class="section-heading">
-          <p class="eyebrow">Leadership</p>
-          <h2>Active in technical and campus communities</h2>
-        </div>
-        <div class="timeline">
-          <div>
-            <span>2025 - 2026</span>
-            <h3>Department Association President</h3>
-          </div>
-          <div>
-            <span>2025 - 2026</span>
-            <h3>College Union General Secretary</h3>
-          </div>
-          <div>
-            <span>2025 - 2026</span>
-            <h3>Mulearn Campus Lead</h3>
-          </div>
-          <div>
-            <span>2024 - 2025</span>
-            <h3>GDG Co-Design Lead</h3>
-          </div>
-          <div>
-            <span>2023 - 2026</span>
-            <h3>NCC Cadet and IIC Member</h3>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-pad credentials">
-        <div class="section-heading">
-          <p class="eyebrow">Education & Certifications</p>
-          <h2>Academic foundation with practical certifications</h2>
-        </div>
-        <div class="credential-groups">
-          <div class="credential-group">
-            <h3>Education</h3>
-            <div class="education-grid">
-              <article>
-                <span>2023 - 2026</span>
-                <h4>Bachelor of Computer Applications</h4>
-                <p>St. George's College Aruvithura - Completed</p>
-              </article>
-              <article>
-                <span>2023</span>
-                <h4>Higher Secondary Education</h4>
-                <p>SMV HSS Poonjar</p>
-              </article>
-              <article>
-                <span>2021</span>
-                <h4>Secondary School</h4>
-                <p>SMV HSS Poonjar</p>
-              </article>
-            </div>
-          </div>
-
-          <div class="credential-group">
-            <h3>Certifications</h3>
-            <div class="certification-grid">
-              <article class="certificate-card">
-                <span>Issued Jun 2026</span>
-                <h4>Deloitte Technology Job Simulation</h4>
-                <p>Deloitte - Forage virtual experience program</p>
-                <a class="credential-link" href="assets/certificates/deloitte.pdf" target="_blank" rel="noopener">
-                  View certificate
-                </a>
-              </article>
-              <article class="certificate-card">
-                <span>Issued Mar 2025</span>
-                <h4>Introduction to Front-End Development</h4>
-                <p>Meta - Coursera</p>
-                <a
-                  class="credential-link"
-                  href="assets/certificates/introduction-to-front-end-development.pdf"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View certificate
-                </a>
-              </article>
-              <article class="certificate-card">
-                <span>Issued Nov 2025</span>
-                <h4>Programming for Everybody: Getting Started with Python</h4>
-                <p>University of Michigan - Coursera</p>
-                <a
-                  class="credential-link"
-                  href="assets/certificates/programming-for-everybody-python.pdf"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View certificate
-                </a>
-              </article>
-              <article class="certificate-card">
-                <span>Issued Nov 2025</span>
-                <h4>Programming in Python</h4>
-                <p>Meta - Coursera</p>
-                <a
-                  class="credential-link"
-                  href="assets/certificates/programming-in-python.pdf"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View certificate
-                </a>
-              </article>
-              <article class="certificate-card">
-                <span>Issued Nov 2025</span>
-                <h4>Python Data Structures</h4>
-                <p>University of Michigan - Coursera</p>
-                <a
-                  class="credential-link"
-                  href="assets/certificates/python-data-structures.pdf"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View certificate
-                </a>
-              </article>
-              <article class="certificate-card">
-                <span>Issued Nov 2024</span>
-                <h4>Modern C++</h4>
-                <p>NPTEL - SWAYAM</p>
-                <a
-                  class="credential-link"
-                  href="assets/certificates/nptel-modern-cpp.pdf"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View certificate
-                </a>
-              </article>
-              <article class="certificate-card">
-                <span>Additional Credentials</span>
-                <h4>NCC B & C Certificates</h4>
-                <p>National Cadet Corps</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-section section-pad">
-        <div class="contact-copy">
-          <p class="eyebrow">Contact</p>
-          <h2>Let's build something useful together.</h2>
-          <p>
-            I am open to software developer, web developer, and full-stack roles where I can
-            contribute to practical applications, dashboards, APIs, and user-focused workflows.
-          </p>
-          <div class="contact-status">
-            <span></span>
-            Available for internships, junior roles, and project opportunities
-          </div>
-          <div class="contact-highlights" aria-label="Contact highlights">
-            <div>
-              <strong>Usually replies</strong>
-              <span>Within a day</span>
-            </div>
-            <div>
-              <strong>Based in</strong>
-              <span>Kottayam, Kerala</span>
-            </div>
-            <div>
-              <strong>Open to</strong>
-              <span>Remote and onsite roles</span>
-            </div>
-          </div>
-        </div>
-        <div class="contact-panel" aria-label="Contact options">
-          <form class="quick-contact-form" data-contact-form>
-            <div class="form-intro">
-              <span>Quick message</span>
-              <h3>Send a prepared enquiry</h3>
-              <p>Fill this once and open the message in WhatsApp or Gmail.</p>
-            </div>
-            <div class="form-row">
-              <label for="contact-name">Name</label>
-              <input id="contact-name" name="name" type="text" placeholder="Your name" required />
-            </div>
-            <div class="form-row">
-              <label for="contact-email">Email</label>
-              <input id="contact-email" name="email" type="email" placeholder="you@example.com" required />
-            </div>
-            <div class="form-row full">
-              <label for="contact-topic">Opportunity</label>
-              <input
-                id="contact-topic"
-                name="topic"
-                type="text"
-                placeholder="Developer role, internship, or project"
-                required
-              />
-            </div>
-            <div class="form-row full">
-              <label for="contact-message">Message</label>
-              <textarea
-                id="contact-message"
-                name="message"
-                rows="4"
-                placeholder="Write a short message"
-                required
-              ></textarea>
-            </div>
-            <div class="form-actions full">
-              <label for="contact-method">Send via</label>
-              <select id="contact-method" name="method" aria-label="Choose contact method">
-                <option value="whatsapp">WhatsApp</option>
-                <option value="email">Email</option>
-              </select>
-              <button type="submit">Open Message</button>
-            </div>
-          </form>
-          <a
-            class="contact-card primary-contact"
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=johnsonjohnym5@gmail.com"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span>Email</span>
-            <strong>johnsonjohnym5@gmail.com</strong>
-            <small>Best for role opportunities and project discussions</small>
-          </a>
-          <a
-            class="contact-card"
-            href="https://wa.me/918078242163?text=Hi%20Johnson%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span>WhatsApp</span>
-            <strong>Message directly</strong>
-            <small>Fastest way to start a role or project conversation</small>
-          </a>
-          <a class="contact-card" href="tel:+918078242163">
-            <span>Phone</span>
-            <strong>+91 80782 42163</strong>
-            <small>Quick calls and direct coordination</small>
-          </a>
-          <a
-            class="contact-card"
-            href="https://linkedin.com/in/johnson-johny104"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span>LinkedIn</span>
-            <strong>johnson-johny104</strong>
-            <small>Connect professionally</small>
-          </a>
-          <a class="contact-card" href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer">
-            <span>GitHub</span>
-            <strong>johnsonjohny</strong>
-            <small>View code and project activity</small>
-          </a>
+      <section id="contact" class="contact container">
+        <div class="contact-heading"><p class="eyebrow"><span>07</span> Get in touch</p><p class="contact-status"><i></i> Currently open to work</p><h2>Let's create<br />something <em>good.</em></h2><p>Have a role, a project, or an idea worth exploring? I would love to hear about it.</p></div>
+        <div class="contact-panel">
+          <a class="contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=johnsonjohnym5@gmail.com" target="_blank" rel="noopener noreferrer"><span>Send an email</span><strong>johnsonjohnym5@gmail.com</strong><b>↗</b></a>
+          <div class="contact-grid"><a href="https://linkedin.com/in/johnson-johny104" target="_blank" rel="noreferrer"><span>01</span><strong>LinkedIn</strong><b>↗</b></a><a href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer"><span>02</span><strong>GitHub</strong><b>↗</b></a><a href="tel:+918078242163"><span>03</span><strong>Call me</strong><b>↗</b></a></div>
+          <p class="contact-location">Based in Kottayam, Kerala<br />Available remotely and on-site.</p>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="footer-brand">
-        <a class="brand" href="#home" aria-label="Johnson Johny home">
-          <span>JJ</span>
-          <strong>Johnson Johny</strong>
-        </a>
-        <p>Full-stack developer building practical web apps, dashboards, and workflows.</p>
-      </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#leadership">Leadership</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="footer-socials" aria-label="Footer contact links">
-        <a href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/johnson-johny104" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=johnsonjohnym5@gmail.com"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Email
-        </a>
-        <a href="#home">Back to top</a>
-      </div>
-    </footer>
-
+    <footer class="footer container"><a class="logo" href="#home">JJ<span>.</span></a><p>Designed and built by Johnson Johny.</p><a href="#home">Back to top ↑</a></footer>
     <script src="script.js"></script>
   </body>
 </html>
