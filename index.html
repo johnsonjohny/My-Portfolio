@@ -15,28 +15,112 @@
       <nav class="navigation" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
+        <a href="#skills">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#certificates">Certifications</a>
         <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
       </nav>
     </header>
 
     <main id="home">
-      <section class="hero container">
-        <div class="hero-copy">
-          <p class="availability"><span></span> Available for opportunities</p>
-          <h1>From rough ideas<br />to <em>real products.</em></h1>
-          <p class="intro">I am Johnson Johny, a full-stack developer building clear, useful applications for people and the teams behind them.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#projects">View my work <span>↓</span></a>
-            <a class="text-button" href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">Download resume <span>↗</span></a>
+      <section class="hero-section">
+        <div class="container hero-layout">
+          <!-- Left Column: Copy & Actions -->
+          <div class="hero-copy">
+            <div class="hero-status-pill">
+              <span class="status-pulse-dot"></span>
+              <span>Available for opportunities · 2026</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-intro-name">I am Johnson Johny.</span>
+              From architectural concepts<br />
+              to <em>real, resilient products.</em>
+            </h1>
+
+            <p class="hero-lead">
+              A Python Full-stack Developer building scalable APIs, relational data architectures, and reactive user interfaces. Currently interning at SMEC Technologies.
+            </p>
+
+            <div class="hero-tech-strip">
+              <span>React.js</span>
+              <i>·</i>
+              <span>Python</span>
+              <i>·</i>
+              <span>FastAPI</span>
+              <i>·</i>
+              <span>MySQL</span>
+              <i>·</i>
+              <span>REST APIs</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn-hero-primary" href="#projects">
+                <span>View selected work</span>
+                <b>↓</b>
+              </a>
+              <a class="btn-hero-secondary" href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">
+                <span>Resume PDF</span>
+                <b>↗</b>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Portrait & Floating Credential Badges -->
+          <div class="hero-visual">
+            <div class="portrait-container">
+              <!-- Top Floating Credential Badge with Name -->
+              <div class="floating-badge badge-top">
+                <span class="badge-icon">⚡</span>
+                <div>
+                  <strong>Johnson Johny</strong>
+                  <small>Python Full-stack Intern @ SMEC</small>
+                </div>
+              </div>
+
+              <!-- Portrait Frame -->
+              <div class="portrait-frame">
+                <img src="assets/profile-photo.jpeg" alt="Johnson Johny - Full-stack Developer" />
+              </div>
+
+              <!-- Bottom Floating Credential Badge -->
+              <div class="floating-badge badge-bottom">
+                <span class="badge-icon">🏛️</span>
+                <div>
+                  <strong>College Union Gen. Secretary</strong>
+                  <small>St. George's College · 25-26</small>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="hero-image-wrap">
-          <div class="image-label">Johnson Johny<br /><span>Full-stack developer</span></div>
-          <div class="hero-image"><img src="assets/profile-photo.jpeg" alt="Johnson Johny" /></div>
-          <div class="image-index">01 / 01</div>
+
+        <!-- Hero Footer Status Bar -->
+        <div class="hero-footer-bar container">
+          <div class="footer-meta-item">
+            <span class="meta-dot"></span>
+            <span>Kottayam, Kerala, India</span>
+          </div>
+          <div class="hero-social-links">
+            <a href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer" class="hero-social-link">
+              <span>GitHub</span>
+              <b>↗</b>
+            </a>
+            <a href="https://linkedin.com/in/johnson-johny104" target="_blank" rel="noreferrer" class="hero-social-link">
+              <span>LinkedIn</span>
+              <b>↗</b>
+            </a>
+            <a href="mailto:johnsonjohnym5@gmail.com" class="hero-social-link">
+              <span>Email</span>
+              <b>↗</b>
+            </a>
+          </div>
+          <a class="hero-scroll-hint" href="#about">
+            <span>Scroll to explore</span>
+            <b>↓</b>
+          </a>
         </div>
-        <div class="hero-footer"><span>Kerala, India</span><span>React / FastAPI / MySQL</span><a href="#about">Scroll to explore <b>↓</b></a></div>
       </section>
 
       <section id="about" class="about container section">
@@ -52,63 +136,844 @@
       </section>
 
       <section id="projects" class="projects section">
-        <div class="container"><div class="eyebrow"><span>02</span> Selected work</div><div class="section-heading"><h2>Useful by design.<br /><em>Built to last.</em></h2><p>End-to-end applications shaped around the tasks people need to finish every day.</p></div></div>
-        <div class="project-showcase container">
-          <article class="featured-project reveal">
-            <div class="featured-copy">
-              <span class="project-count">Featured project / 01</span>
-              <h2>JournalFlow</h2>
-              <p class="featured-subtitle">Journal Paper Management System</p>
-              <p class="featured-description">A complete editorial workspace built for paper submissions, reviewer coordination, decisions, and a clear view of every step in the publishing process.</p>
-              <div class="project-tags"><span>React</span><span>FastAPI</span><span>MySQL</span><span>Role-based access</span></div>
-              <div class="featured-actions"><a href="https://jpms-alpha.vercel.app?_vercel_share=rhQfmqu1v3y1ACj1kehrMEA9EOGv19op" target="_blank" rel="noreferrer">Open live project <b>&nearr;</b></a><a href="https://github.com/johnsonjohny/JPMS" target="_blank" rel="noreferrer">View source <b>&nearr;</b></a></div>
+        <div class="container">
+          <div class="eyebrow"><span>02</span> Selected work</div>
+          <div class="section-heading">
+            <div>
+              <h2>Useful by design.<br /><em>Built to last.</em></h2>
+              <p class="section-subtext">End-to-end applications shaped around the tasks people need to finish every day.</p>
             </div>
-            <div class="featured-image"><img src="assets/journalflow.png" alt="JournalFlow project dashboard" /><span>JournalFlow / editorial workspace</span></div>
-          </article>
-          <div class="secondary-projects">
-            <article class="secondary-project reveal"><div class="secondary-top"><span>02</span><span>PHP / MySQL / AJAX</span></div><div class="secondary-art food-art"><span>Food, where you are.</span><i></i><i></i></div><p class="project-kind">Mini project</p><h3>Train Food Delivery Management System</h3><p>Route-aware food ordering for train passengers, vendors, and administrators.</p><ul><li>Orders</li><li>Vendors</li><li>Tracking</li></ul></article>
-            <article class="secondary-project reveal"><div class="secondary-top"><span>03</span><span>PHP / Chart.js</span></div><div class="secondary-art retention-art"><strong>92.4<small>%</small></strong><div><i></i><i></i><i></i><i></i><i></i></div></div><p class="project-kind">Micro project</p><h3>School Retention Rate Analysis</h3><p>A clear visual dashboard for comparing education retention data.</p><ul><li>Charts</li><li>Filters</li><li>Reports</li></ul></article>
+            <div class="project-filter-pills" role="tablist" aria-label="Project filters">
+              <button type="button" class="proj-filter-btn is-active" data-filter="all">All (3)</button>
+              <button type="button" class="proj-filter-btn" data-filter="fullstack">Full-Stack</button>
+              <button type="button" class="proj-filter-btn" data-filter="web">PHP / MySQL</button>
+              <button type="button" class="proj-filter-btn" data-filter="analytics">Analytics</button>
+            </div>
           </div>
         </div>
-        <div class="project-list container">
-          <article class="project-card feature reveal">
-            <div class="project-meta"><span>01</span><span>React / FastAPI</span></div>
-            <div class="project-main"><div><p class="project-kind">Main project</p><h3>Journal Paper<br />Management System</h3><p>One shared place for authors, reviewers, and editors to submit papers, manage reviews, make decisions, and track progress.</p><ul><li>Role-based access</li><li>Review workflow</li><li>Analytics</li></ul></div><div class="project-actions"><a href="https://jpms-alpha.vercel.app?_vercel_share=rhQfmqu1v3y1ACj1kehrMEA9EOGv19op" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/johnsonjohny/JPMS" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
-            <div class="project-preview journalflow-preview"><img src="assets/journalflow.png" alt="JournalFlow dashboard preview" /></div>
+
+        <div class="project-showcase container">
+          <!-- 01 Flagship: JournalFlow -->
+          <article class="featured-project reveal" data-category="fullstack">
+            <div class="featured-copy">
+              <div class="project-badge-row">
+                <span class="project-count">01 / Featured Project</span>
+                <span class="project-status-pill"><i class="status-pulse"></i> Live on Vercel</span>
+              </div>
+              <h2>JournalFlow</h2>
+              <p class="featured-subtitle">Journal Paper Management System</p>
+              <p class="featured-description">
+                A complete editorial workspace engineered for academic paper submissions, reviewer coordination, editorial decisions, and transparent tracking at every phase of publishing.
+              </p>
+              <div class="project-tags">
+                <span>React.js</span>
+                <span>FastAPI</span>
+                <span>MySQL</span>
+                <span>Role-based Access</span>
+                <span>REST API</span>
+              </div>
+              <div class="featured-actions">
+                <a href="https://jpms-alpha.vercel.app?_vercel_share=rhQfmqu1v3y1ACj1kehrMEA9EOGv19op" target="_blank" rel="noopener noreferrer" class="btn-proj-primary">
+                  <span>Open live project</span>
+                  <b>↗</b>
+                </a>
+                <a href="https://github.com/johnsonjohny/JPMS" target="_blank" rel="noopener noreferrer" class="btn-proj-secondary">
+                  <span>View source</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </div>
+
+            <div class="featured-browser-frame">
+              <div class="browser-chrome">
+                <div class="browser-dots">
+                  <i></i><i></i><i></i>
+                </div>
+                <div class="browser-url-bar">
+                  <span>jpms-alpha.vercel.app</span>
+                </div>
+              </div>
+              <div class="featured-image">
+                <img src="assets/journalflow.png" alt="JournalFlow editorial workspace dashboard" loading="lazy" />
+                <div class="image-glass-caption">
+                  <span>JournalFlow / Editorial Review Dashboard</span>
+                </div>
+              </div>
+            </div>
           </article>
-          <article class="project-card reveal"><div class="project-meta"><span>02</span><span>PHP / MySQL / AJAX</span></div><div class="project-main"><div><p class="project-kind">Mini project</p><h3>Train Food Delivery<br />Management System</h3><p>A practical ordering flow that helps passengers find food vendors along their train route.</p><ul><li>Order tracking</li><li>Vendor portal</li><li>Admin panel</li></ul></div></div><div class="project-preview train-preview"><span>Food delivery<br />for the journey.</span><div class="train-track"></div></div></article>
-          <article class="project-card reveal"><div class="project-meta"><span>03</span><span>PHP / Chart.js</span></div><div class="project-main"><div><p class="project-kind">Micro project</p><h3>School Retention<br />Rate Analysis</h3><p>A filterable dashboard for analysing school retention across regions, levels, and demographics.</p><ul><li>Data visualisation</li><li>Dynamic filters</li><li>Reports</li></ul></div></div><div class="project-preview data-preview"><span>92.4%</span><div><i></i><i></i><i></i><i></i><i></i></div></div></article>
+
+          <!-- Secondary Projects Grid (02 & 03) -->
+          <div class="secondary-projects">
+            <!-- 02 Train Food Delivery -->
+            <article class="secondary-project reveal" data-category="web">
+              <div class="secondary-top">
+                <span class="proj-num">02</span>
+                <span class="proj-tech">PHP / MySQL / AJAX</span>
+              </div>
+
+              <!-- Visual Route Timeline Art -->
+              <div class="secondary-art food-art">
+                <div class="route-tracker">
+                  <div class="route-station">
+                    <i class="station-dot"></i>
+                    <span>Kottayam</span>
+                  </div>
+                  <div class="route-line"><i class="train-moving"></i></div>
+                  <div class="route-station active">
+                    <i class="station-dot active"></i>
+                    <span>Ernakulam</span>
+                  </div>
+                  <div class="route-line"></div>
+                  <div class="route-station">
+                    <i class="station-dot"></i>
+                    <span>Thrissur</span>
+                  </div>
+                </div>
+                <div class="art-floating-pill">
+                  <span>🍱 Order Dispatched</span>
+                </div>
+              </div>
+
+              <div class="secondary-content">
+                <p class="project-kind">Mini Project</p>
+                <h3>Train Food Delivery Management System</h3>
+                <p class="proj-summary">
+                  Route-aware food ordering workflow connecting train passengers, onboard food vendors, and administrators with real-time status updates.
+                </p>
+                <div class="project-tags">
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                  <span>AJAX</span>
+                  <span>Vendor Portal</span>
+                </div>
+                <div class="secondary-actions">
+                  <a href="https://github.com/johnsonjohny" target="_blank" rel="noopener noreferrer" class="proj-card-link">
+                    <span>View repository</span>
+                    <b>↗</b>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 School Retention Rate Analysis -->
+            <article class="secondary-project reveal" data-category="analytics">
+              <div class="secondary-top">
+                <span class="proj-num">03</span>
+                <span class="proj-tech">PHP / Chart.js</span>
+              </div>
+
+              <!-- Visual Retention Chart Art -->
+              <div class="secondary-art retention-art">
+                <div class="kpi-display">
+                  <span class="kpi-label">Average Retention</span>
+                  <strong class="kpi-number">92.4<small>%</small></strong>
+                  <span class="kpi-trend">↑ +3.2% vs baseline</span>
+                </div>
+                <div class="chart-bars">
+                  <div class="bar" style="--bar-h: 42%;"><span class="bar-tag">D1</span></div>
+                  <div class="bar" style="--bar-h: 68%;"><span class="bar-tag">D2</span></div>
+                  <div class="bar" style="--bar-h: 55%;"><span class="bar-tag">D3</span></div>
+                  <div class="bar highlighted" style="--bar-h: 88%;"><span class="bar-tag">D4</span></div>
+                  <div class="bar" style="--bar-h: 96%;"><span class="bar-tag">D5</span></div>
+                </div>
+              </div>
+
+              <div class="secondary-content">
+                <p class="project-kind">Micro Project</p>
+                <h3>School Retention Rate Analysis</h3>
+                <p class="proj-summary">
+                  Interactive education analytics dashboard engineered for visualizing and comparing retention metrics across districts, grade levels, and demographics.
+                </p>
+                <div class="project-tags">
+                  <span>PHP</span>
+                  <span>Chart.js</span>
+                  <span>MySQL</span>
+                  <span>Dynamic Filters</span>
+                </div>
+                <div class="secondary-actions">
+                  <a href="https://github.com/johnsonjohny" target="_blank" rel="noopener noreferrer" class="proj-card-link">
+                    <span>View repository</span>
+                    <b>↗</b>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="skills" class="skills container section">
-        <div class="eyebrow"><span>03</span> Expertise</div>
-        <div class="skills-layout"><div><h2>The full picture,<br /><em>considered.</em></h2><p>I work across the product stack to make experiences consistent, understandable, and technically sound.</p></div><div class="skill-groups reveal"><article><span>01</span><h3>Frontend</h3><p>React.js, JavaScript, HTML5, CSS3, AJAX</p></article><article><span>02</span><h3>Backend</h3><p>Python, FastAPI, PHP, REST APIs, authentication</p></article><article><span>03</span><h3>Database and tools</h3><p>MySQL, Git, GitHub, VS Code, database design</p></article><article><span>04</span><h3>Strengths</h3><p>Problem solving, data visualisation, OOP, leadership</p></article></div></div>
-      </section>
+      <section id="skills" class="skills section">
+        <div class="container">
+          <div class="eyebrow"><span>03</span> Technical Expertise</div>
+          <div class="skills-header">
+            <div>
+              <h2>The full stack,<br /><em>architected for resilience.</em></h2>
+              <p class="section-subtext">
+                Disciplined engineering across the software lifecycle—from async API endpoints and relational schemas to accessible, component-driven user interfaces.
+              </p>
+            </div>
+            <div class="skills-summary-pill">
+              <span class="pill-dot"></span>
+              <span>Python Full-Stack Core</span>
+            </div>
+          </div>
 
-      <section class="experience"><div class="container"><div class="eyebrow"><span>04</span> Experience and education</div><div class="experience-grid"><div class="experience-intro"><h2>Always learning,<br /><em>always building.</em></h2><a class="inline-link" href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener">View complete resume <span>↗</span></a></div><div class="experience-list reveal"><article><span>2026 - present</span><h3>Python Full-stack Developer Intern</h3><p>SMEC Technologies · Ernakulam, Kerala</p></article><article><span>2023 - 2026</span><h3>Bachelor of Computer Applications</h3><p>St. George's College, Aruvithura</p></article></div></div></div></section>
+          <!-- 4-Pillar Tech Bento Grid -->
+          <div class="skills-bento-grid">
+            <!-- Pillar 01: Frontend Architecture -->
+            <article class="skill-card reveal">
+              <div class="skill-card-top">
+                <span class="skill-pillar-idx">01</span>
+                <span class="skill-category-badge">Client Layer</span>
+              </div>
+              <div class="skill-card-body">
+                <h3>Frontend Architecture</h3>
+                <p class="skill-desc">
+                  Crafting accessible, reactive web applications with modular component hierarchies, deterministic state management, and fluid responsive design.
+                </p>
+                <div class="skill-tags">
+                  <span class="tag-featured">React.js</span>
+                  <span class="tag-featured">JavaScript (ES6+)</span>
+                  <span>HTML5</span>
+                  <span>CSS3 / Flexbox</span>
+                  <span>CSS Grid</span>
+                  <span>AJAX / Fetch</span>
+                  <span>DOM Architecture</span>
+                </div>
+              </div>
+            </article>
 
-      <section id="leadership" class="leadership"><div class="container"><div class="leadership-heading"><div class="eyebrow"><span>05</span> Leadership</div><h2>Leading with<br /><em>curiosity and care.</em></h2><p>Community work has taught me how to listen, organise, and bring people together around a shared goal.</p></div><div class="leadership-list reveal"><article><span>2025 - 2026</span><div><h3>Department Association President</h3><p>Represented students, coordinated departmental initiatives, and created opportunities for participation.</p></div><b>01</b></article><article><span>2025 - 2026</span><div><h3>College Union General Secretary</h3><p>Worked across student groups to support campus events, communication, and collective action.</p></div><b>02</b></article><article><span>2025 - 2026</span><div><h3>Mulearn Campus Lead</h3><p>Helped grow a peer-learning community focused on technology, skills, and career development.</p></div><b>03</b></article><article><span>2024 - 2025</span><div><h3>GDG Co-Design Lead</h3><p>Contributed to visual communication and community experiences for Google Developer Groups activities.</p></div><b>04</b></article><article><span>2023 - 2026</span><div><h3>NCC Cadet and IIC Member</h3><p>Developed discipline, teamwork, and an active interest in innovation beyond the classroom.</p></div><b>05</b></article></div></div></section>
+            <!-- Pillar 02: Backend & APIs -->
+            <article class="skill-card reveal">
+              <div class="skill-card-top">
+                <span class="skill-pillar-idx">02</span>
+                <span class="skill-category-badge">Service Layer</span>
+              </div>
+              <div class="skill-card-body">
+                <h3>Backend &amp; API Services</h3>
+                <p class="skill-desc">
+                  Building asynchronous microservices, resilient REST endpoints, request validation pipelines, and secure token-based user authentication.
+                </p>
+                <div class="skill-tags">
+                  <span class="tag-featured">Python</span>
+                  <span class="tag-featured">FastAPI (Async)</span>
+                  <span class="tag-featured">RESTful APIs</span>
+                  <span>PHP</span>
+                  <span>JWT Authentication</span>
+                  <span>C++</span>
+                  <span>Middleware</span>
+                </div>
+              </div>
+            </article>
 
-      <section id="certificates" class="certificates container section">
-        <div class="eyebrow"><span>06</span> Certifications</div>
-        <div class="certificates-heading"><h2>Learning with<br /><em>intention.</em></h2><p>Courses and practical programs that continue to strengthen my development foundations.</p></div>
-        <div class="certificate-grid reveal">
-          <a href="assets/certificates/deloitte.pdf" target="_blank" rel="noopener"><span>01</span><p>Deloitte</p><h3>Technology Job Simulation</h3><small>Forage · 2026</small><b>View ↗</b></a>
-          <a href="assets/certificates/introduction-to-front-end-development.pdf" target="_blank" rel="noopener"><span>02</span><p>Meta</p><h3>Introduction to Front-End Development</h3><small>Coursera · 2025</small><b>View ↗</b></a>
-          <a href="assets/certificates/programming-in-python.pdf" target="_blank" rel="noopener"><span>03</span><p>Meta</p><h3>Programming in Python</h3><small>Coursera · 2025</small><b>View ↗</b></a>
-          <a href="assets/certificates/python-data-structures.pdf" target="_blank" rel="noopener"><span>04</span><p>University of Michigan</p><h3>Python Data Structures</h3><small>Coursera · 2025</small><b>View ↗</b></a>
-          <a href="assets/certificates/programming-for-everybody-python.pdf" target="_blank" rel="noopener"><span>05</span><p>University of Michigan</p><h3>Programming for Everybody</h3><small>Coursera · 2025</small><b>View ↗</b></a>
-          <a href="assets/certificates/nptel-modern-cpp.pdf" target="_blank" rel="noopener"><span>06</span><p>NPTEL</p><h3>Modern C++</h3><small>SWAYAM · 2024</small><b>View ↗</b></a>
+            <!-- Pillar 03: Database & Systems -->
+            <article class="skill-card reveal">
+              <div class="skill-card-top">
+                <span class="skill-pillar-idx">03</span>
+                <span class="skill-category-badge">Persistence Layer</span>
+              </div>
+              <div class="skill-card-body">
+                <h3>Data Modeling &amp; Storage</h3>
+                <p class="skill-desc">
+                  Designing third-normal-form relational databases, optimized indexes, referential integrity constraints, and reliable data pipelines.
+                </p>
+                <div class="skill-tags">
+                  <span class="tag-featured">MySQL</span>
+                  <span class="tag-featured">Schema Architecture</span>
+                  <span>Relational Modeling</span>
+                  <span>Query Optimization</span>
+                  <span>Database Normalization</span>
+                  <span>Data Integrity</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pillar 04: Engineering Strengths -->
+            <article class="skill-card reveal">
+              <div class="skill-card-top">
+                <span class="skill-pillar-idx">04</span>
+                <span class="skill-category-badge">Practices &amp; Tools</span>
+              </div>
+              <div class="skill-card-body">
+                <h3>Engineering Workflow</h3>
+                <p class="skill-desc">
+                  Employing systematic version control, API contract testing, clean architecture conventions, and collaborative agile problem solving.
+                </p>
+                <div class="skill-tags">
+                  <span class="tag-featured">Git &amp; GitHub</span>
+                  <span class="tag-featured">VS Code</span>
+                  <span>Postman</span>
+                  <span>OOP Paradigm</span>
+                  <span>Agile Collaboration</span>
+                  <span>Code Review</span>
+                  <span>Data Visualisation</span>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="contact" class="contact container">
-        <div class="contact-heading"><p class="eyebrow"><span>07</span> Get in touch</p><p class="contact-status"><i></i> Currently open to work</p><h2>Let's create<br />something <em>good.</em></h2><p>Have a role, a project, or an idea worth exploring? I would love to hear about it.</p></div>
-        <div class="contact-panel">
-          <a class="contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=johnsonjohnym5@gmail.com" target="_blank" rel="noopener noreferrer"><span>Send an email</span><strong>johnsonjohnym5@gmail.com</strong><b>↗</b></a>
-          <div class="contact-grid"><a href="https://linkedin.com/in/johnson-johny104" target="_blank" rel="noreferrer"><span>01</span><strong>LinkedIn</strong><b>↗</b></a><a href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer"><span>02</span><strong>GitHub</strong><b>↗</b></a><a href="tel:+918078242163"><span>03</span><strong>Call me</strong><b>↗</b></a></div>
-          <p class="contact-location">Based in Kottayam, Kerala<br />Available remotely and on-site.</p>
+      <section id="experience" class="experience section">
+        <div class="container">
+          <div class="eyebrow"><span>04</span> Experience & Education</div>
+          <div class="experience-header">
+            <div>
+              <h2>Always learning,<br /><em>always building.</em></h2>
+              <p class="section-subtext">
+                Bridging computer science principles with hands-on industry application—from relational database modeling to reactive interfaces.
+              </p>
+            </div>
+            <a class="btn-resume-download" href="assets/Johnson_Johny_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              <span>View complete resume</span>
+              <b>↗</b>
+            </a>
+          </div>
+
+          <!-- Dual-Track Grid: Experience & Education -->
+          <div class="experience-dual-grid">
+            <!-- Track A: Professional Experience -->
+            <div class="track-col reveal">
+              <div class="track-header">
+                <span class="track-badge">Industry Experience</span>
+                <span class="track-count">01 Position</span>
+              </div>
+
+              <div class="timeline-card">
+                <div class="card-timeline-node">
+                  <span class="node-dot active"></span>
+                  <span class="node-line"></span>
+                </div>
+                <div class="card-inner">
+                  <div class="card-meta-row">
+                    <span class="tenure-badge active">2026 — Present</span>
+                    <span class="status-indicator">● Active Role</span>
+                  </div>
+                  <h3 class="role-heading">Python Full-stack Developer Intern</h3>
+                  <div class="org-row">
+                    <strong class="org-name">SMEC Technologies</strong>
+                    <span class="org-loc">Ernakulam, Kerala</span>
+                  </div>
+                  <p class="role-summary">
+                    Contributing to full-cycle web development, from architectural API design to reactive user interfaces and database optimizations.
+                  </p>
+                  <ul class="role-bullets">
+                    <li>Developed responsive client interfaces in React.js integrated with asynchronous FastAPI backend endpoints.</li>
+                    <li>Designed normalized MySQL database schemas, writing efficient queries and migration scripts.</li>
+                    <li>Implemented secure token-based authentication (JWT) and role-based permissions for enterprise modules.</li>
+                    <li>Collaborated through Git version control, pull requests, and agile sprint planning.</li>
+                  </ul>
+                  <div class="track-tags">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>React.js</span>
+                    <span>MySQL</span>
+                    <span>REST APIs</span>
+                    <span>Git</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Track B: Academic Education -->
+            <div class="track-col reveal">
+              <div class="track-header">
+                <span class="track-badge">Formal Education</span>
+                <span class="track-count">Degree & Honors</span>
+              </div>
+
+              <div class="timeline-card">
+                <div class="card-timeline-node">
+                  <span class="node-dot"></span>
+                  <span class="node-line"></span>
+                </div>
+                <div class="card-inner">
+                  <div class="card-meta-row">
+                    <span class="tenure-badge">2023 — 2026</span>
+                    <span class="status-indicator">Graduation 2026</span>
+                  </div>
+                  <h3 class="role-heading">Bachelor of Computer Applications (BCA)</h3>
+                  <div class="org-row">
+                    <strong class="org-name">St. George's College, Aruvithura</strong>
+                    <span class="org-loc">Kottayam, Kerala</span>
+                  </div>
+                  <p class="role-summary">
+                    Comprehensive study in computer science fundamentals, algorithmic problem solving, software engineering methodologies, and database architecture.
+                  </p>
+                  <ul class="role-bullets">
+                    <li><strong>Key Coursework:</strong> Data Structures & Algorithms, Object-Oriented Programming (Python & C++), DBMS, Computer Networks, and Web Application Development.</li>
+                    <li><strong>Governance & Leadership:</strong> Elected <em>College Union General Secretary</em> and <em>Department Association President</em>, coordinating campus-wide tech and cultural events.</li>
+                    <li><strong>Academic Excellence:</strong> Consistently engaged in hands-on practical software implementations, including the JournalFlow publishing workspace.</li>
+                  </ul>
+                  <div class="track-tags">
+                    <span>Computer Applications</span>
+                    <span>Data Structures</span>
+                    <span>DBMS</span>
+                    <span>OOP</span>
+                    <span>Student Governance</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="leadership" class="leadership section">
+        <div class="container">
+          <div class="eyebrow"><span>05</span> Leadership & Community</div>
+          <div class="leadership-header">
+            <div>
+              <h2>Leading with<br /><em>curiosity and care.</em></h2>
+              <p class="section-subtext">
+                Community work and student governance have taught me how to listen closely, coordinate complex initiatives, and bring people together around shared outcomes.
+              </p>
+            </div>
+            <!-- Impact Metrics Strip -->
+            <div class="leadership-kpis" aria-label="Leadership Impact Highlights">
+              <div class="kpi-item">
+                <strong>05</strong>
+                <span>Leadership Roles</span>
+              </div>
+              <div class="kpi-item">
+                <strong>1,000+</strong>
+                <span>Students Represented</span>
+              </div>
+              <div class="kpi-item">
+                <strong>2</strong>
+                <span>Tech Communities</span>
+              </div>
+              <div class="kpi-item">
+                <strong>3 Yrs</strong>
+                <span>NCC Discipline</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Grid of 5 Roles -->
+          <div class="leadership-grid">
+            <!-- 01 Flagship: College Union General Secretary -->
+            <article class="leadership-card card-featured reveal">
+              <div class="card-top">
+                <div class="role-tenure-tag">2025 — 2026</div>
+                <span class="role-idx">01</span>
+              </div>
+              <div class="card-body">
+                <span class="role-org-pill">St. George's College, Aruvithura</span>
+                <h3>College Union General Secretary</h3>
+                <p class="role-description">
+                  Elected to the institution's highest student governance office. Spearheaded campus-wide student initiatives, facilitated inter-departmental operations, liaised between collegiate leadership and student bodies, and organized college-scale cultural and academic events.
+                </p>
+                <div class="role-tags">
+                  <span>Elected Governance</span>
+                  <span>Campus Operations</span>
+                  <span>Student Advocacy</span>
+                  <span>Event Direction</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 Department Association President -->
+            <article class="leadership-card reveal">
+              <div class="card-top">
+                <div class="role-tenure-tag">2025 — 2026</div>
+                <span class="role-idx">02</span>
+              </div>
+              <div class="card-body">
+                <span class="role-org-pill">Department of Computer Applications</span>
+                <h3>Department Association President</h3>
+                <p class="role-description">
+                  Directed association activities for computer science students, oversaw peer mentorship circles, coordinated technical symposia, and bridged academic curriculum with practical student tech projects.
+                </p>
+                <div class="role-tags">
+                  <span>Department Leadership</span>
+                  <span>Technical Symposia</span>
+                  <span>Peer Mentorship</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 Mulearn Campus Lead -->
+            <article class="leadership-card reveal">
+              <div class="card-top">
+                <div class="role-tenure-tag">2025 — 2026</div>
+                <span class="role-idx">03</span>
+              </div>
+              <div class="card-body">
+                <span class="role-org-pill">GTech µLearn Foundation</span>
+                <h3>µLearn Campus Lead</h3>
+                <p class="role-description">
+                  Catalyzed an active peer-learning tech community on campus, connecting students to industry roadmaps, micro-hackathons, coding bootcamps, and cross-college tech competitions.
+                </p>
+                <div class="role-tags">
+                  <span>Community Growth</span>
+                  <span>Hackathons</span>
+                  <span>Industry Roadmaps</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 GDG Co-Design Lead -->
+            <article class="leadership-card reveal">
+              <div class="card-top">
+                <div class="role-tenure-tag">2024 — 2025</div>
+                <span class="role-idx">04</span>
+              </div>
+              <div class="card-body">
+                <span class="role-org-pill">Google Developer Groups</span>
+                <h3>GDG Co-Design Lead</h3>
+                <p class="role-description">
+                  Shaped visual communications and community experiences for developer workshops and tech events. Created cohesive design systems and promotional assets for Google developer activities.
+                </p>
+                <div class="role-tags">
+                  <span>Visual Systems</span>
+                  <span>Community Experiences</span>
+                  <span>Design Workshops</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05 NCC Cadet & IIC Member -->
+            <article class="leadership-card reveal">
+              <div class="card-top">
+                <div class="role-tenure-tag">2023 — 2026</div>
+                <span class="role-idx">05</span>
+              </div>
+              <div class="card-body">
+                <span class="role-org-pill">National Cadet Corps & IIC</span>
+                <h3>NCC Cadet & IIC Member</h3>
+                <p class="role-description">
+                  Trained under the National Cadet Corps developing military discipline, resilience, and crisis teamwork. Simultaneously contributed as an active member of the Institution's Innovation Council promoting grassroots startup thinking.
+                </p>
+                <div class="role-tags">
+                  <span>National Cadet Corps</span>
+                  <span>Discipline & Teamwork</span>
+                  <span>Innovation Council</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates" class="certificates section">
+        <div class="container">
+          <div class="eyebrow"><span>06</span> Verified Credentials</div>
+          <div class="certificates-header">
+            <div>
+              <h2>Learning with<br /><em>proven rigor.</em></h2>
+              <p class="section-subtext">
+                Accredited programs and practical industry simulations reinforcing my computer science foundations and full-stack capabilities.
+              </p>
+            </div>
+            <!-- Interactive Category Filter Pills -->
+            <div class="cert-filter-pills" role="tablist" aria-label="Certificate filters">
+              <button type="button" class="cert-filter-btn is-active" data-cert-filter="all">All (6)</button>
+              <button type="button" class="cert-filter-btn" data-cert-filter="python">Python &amp; Systems</button>
+              <button type="button" class="cert-filter-btn" data-cert-filter="frontend">Frontend</button>
+              <button type="button" class="cert-filter-btn" data-cert-filter="industry">Industry</button>
+            </div>
+          </div>
+
+          <!-- 6 High-Craft Credential Bento Cards -->
+          <div class="cert-grid">
+            <!-- 01 Deloitte -->
+            <article class="cert-card reveal" data-cert-category="industry">
+              <div class="cert-top">
+                <span class="cert-issuer-badge issuer-deloitte">Deloitte</span>
+                <span class="cert-verified-pill"><i class="cert-dot"></i> Verified</span>
+              </div>
+              <div class="cert-body">
+                <div class="cert-platform">Forage · Practical Simulation · 2026</div>
+                <h3>Technology Job Simulation</h3>
+                <p class="cert-desc">
+                  Completed client-facing technical casework covering software architecture evaluation, coding design solutions, and technology consulting deliverables.
+                </p>
+                <div class="cert-skills-tags">
+                  <span>Architecture</span>
+                  <span>Software Consulting</span>
+                  <span>Problem Analysis</span>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <a href="assets/certificates/deloitte.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+                  <span>View Certificate</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </article>
+
+            <!-- 02 Meta Frontend -->
+            <article class="cert-card reveal" data-cert-category="frontend">
+              <div class="cert-top">
+                <span class="cert-issuer-badge issuer-meta">Meta</span>
+                <span class="cert-verified-pill"><i class="cert-dot"></i> Verified</span>
+              </div>
+              <div class="cert-body">
+                <div class="cert-platform">Coursera · Meta Professional · 2025</div>
+                <h3>Introduction to Front-End Development</h3>
+                <p class="cert-desc">
+                  Rigorous immersion in modern web development standards, component hierarchy, responsive UI frameworks, and reactive client-side rendering.
+                </p>
+                <div class="cert-skills-tags">
+                  <span>React</span>
+                  <span>JavaScript</span>
+                  <span>UI Systems</span>
+                  <span>Web Standards</span>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <a href="assets/certificates/introduction-to-front-end-development.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+                  <span>View Certificate</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </article>
+
+            <!-- 03 Meta Python -->
+            <article class="cert-card reveal" data-cert-category="python">
+              <div class="cert-top">
+                <span class="cert-issuer-badge issuer-meta">Meta</span>
+                <span class="cert-verified-pill"><i class="cert-dot"></i> Verified</span>
+              </div>
+              <div class="cert-body">
+                <div class="cert-platform">Coursera · Meta Professional · 2025</div>
+                <h3>Programming in Python</h3>
+                <p class="cert-desc">
+                  Object-oriented programming in Python, unit testing methodologies, functional paradigms, and modular program design for production systems.
+                </p>
+                <div class="cert-skills-tags">
+                  <span>Python OOP</span>
+                  <span>Unit Testing</span>
+                  <span>Modular Code</span>
+                  <span>Data Types</span>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <a href="assets/certificates/programming-in-python.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+                  <span>View Certificate</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </article>
+
+            <!-- 04 University of Michigan Data Structures -->
+            <article class="cert-card reveal" data-cert-category="python">
+              <div class="cert-top">
+                <span class="cert-issuer-badge issuer-umich">Univ. of Michigan</span>
+                <span class="cert-verified-pill"><i class="cert-dot"></i> Verified</span>
+              </div>
+              <div class="cert-body">
+                <div class="cert-platform">Coursera · Specialization · 2025</div>
+                <h3>Python Data Structures</h3>
+                <p class="cert-desc">
+                  Advanced data structures including lists, dictionaries, tuples, and file stream handling for multi-step algorithmic analysis and data extraction.
+                </p>
+                <div class="cert-skills-tags">
+                  <span>Data Structures</span>
+                  <span>Algorithm Design</span>
+                  <span>File I/O</span>
+                  <span>Data Pipelines</span>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <a href="assets/certificates/python-data-structures.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+                  <span>View Certificate</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </article>
+
+            <!-- 05 University of Michigan Python for Everybody -->
+            <article class="cert-card reveal" data-cert-category="python">
+              <div class="cert-top">
+                <span class="cert-issuer-badge issuer-umich">Univ. of Michigan</span>
+                <span class="cert-verified-pill"><i class="cert-dot"></i> Verified</span>
+              </div>
+              <div class="cert-body">
+                <div class="cert-platform">Coursera · Specialization · 2025</div>
+                <h3>Programming for Everybody</h3>
+                <p class="cert-desc">
+                  Algorithmic foundations, control structures, function encapsulation, and iterative computing logic using core Python language features.
+                </p>
+                <div class="cert-skills-tags">
+                  <span>Algorithmic Logic</span>
+                  <span>Core Python</span>
+                  <span>Control Flow</span>
+                  <span>Functions</span>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <a href="assets/certificates/programming-for-everybody-python.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+                  <span>View Certificate</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </article>
+
+            <!-- 06 NPTEL Modern C++ -->
+            <article class="cert-card reveal" data-cert-category="python">
+              <div class="cert-top">
+                <span class="cert-issuer-badge issuer-nptel">NPTEL · IIT</span>
+                <span class="cert-verified-pill"><i class="cert-dot"></i> Verified</span>
+              </div>
+              <div class="cert-body">
+                <div class="cert-platform">SWAYAM · Ministry of Education · 2024</div>
+                <h3>Modern C++</h3>
+                <p class="cert-desc">
+                  Rigorous academic curriculum on modern C++ paradigms, templates, STL containers, memory management, and high-performance systems engineering.
+                </p>
+                <div class="cert-skills-tags">
+                  <span>Modern C++</span>
+                  <span>STL</span>
+                  <span>Memory Models</span>
+                  <span>Templates</span>
+                </div>
+              </div>
+              <div class="cert-footer">
+                <a href="assets/certificates/nptel-modern-cpp.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+                  <span>View Certificate</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section container" aria-labelledby="contact-title">
+        <div class="contact-header">
+          <div class="eyebrow"><span>07</span> Get in touch</div>
+          <div class="contact-status"><span class="status-dot"></span> Available for opportunities</div>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Left Column: Direct Channels & Context -->
+          <div class="contact-info-col reveal">
+            <h2 id="contact-title">Let's build<br />something <em>good.</em></h2>
+            <p class="contact-desc">
+              Have a full-time role, a software project, or an idea worth exploring? 
+              Reach out directly or send a message through the form.
+            </p>
+
+            <div class="contact-email-card">
+              <span class="card-label">Primary Email</span>
+              <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=johnsonjohnym5@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-email-address" title="Compose in Gmail">
+                <span>johnsonjohnym5@gmail.com</span>
+                <b class="email-arrow">↗</b>
+              </a>
+              <div class="email-card-actions">
+                <button type="button" class="btn-email-action" id="copy-email-btn" aria-label="Copy email address">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span class="copy-text">Copy email</span>
+                </button>
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=johnsonjohnym5@gmail.com" target="_blank" rel="noopener noreferrer" class="btn-email-action btn-gmail">
+                  <span>Open in Gmail</span>
+                  <b>↗</b>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-channels-grid">
+              <a href="https://linkedin.com/in/johnson-johny104" target="_blank" rel="noreferrer" class="channel-card">
+                <div class="channel-meta"><span>01</span><b>↗</b></div>
+                <div class="channel-name">LinkedIn</div>
+                <div class="channel-handle">johnson-johny104</div>
+              </a>
+              <a href="https://github.com/johnsonjohny" target="_blank" rel="noreferrer" class="channel-card">
+                <div class="channel-meta"><span>02</span><b>↗</b></div>
+                <div class="channel-name">GitHub</div>
+                <div class="channel-handle">johnsonjohny</div>
+              </a>
+              <a href="https://wa.me/918078242163" target="_blank" rel="noreferrer" class="channel-card">
+                <div class="channel-meta"><span>03</span><b>↗</b></div>
+                <div class="channel-name">WhatsApp</div>
+                <div class="channel-handle">+91 80782 42163</div>
+              </a>
+              <a href="tel:+918078242163" class="channel-card">
+                <div class="channel-meta"><span>04</span><b>↗</b></div>
+                <div class="channel-name">Phone</div>
+                <div class="channel-handle">+91 80782 42163</div>
+              </a>
+            </div>
+
+            <div class="contact-local-meta">
+              <div class="location-item">
+                <span class="meta-label">Location</span>
+                <strong class="meta-val">Kottayam, Kerala, India</strong>
+              </div>
+              <div class="time-item">
+                <span class="meta-label">Local Time (IST)</span>
+                <strong class="meta-val" id="ist-clock">IST (UTC+5:30)</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Message Form -->
+          <div class="contact-form-col reveal">
+            <div class="contact-form-card">
+              <div class="form-header">
+                <h3>Send a message</h3>
+                <p>Fill in the details below. Messages are delivered directly to my inbox.</p>
+              </div>
+
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                  <label class="form-label">I'm interested in</label>
+                  <div class="topic-pills" role="radiogroup" aria-label="Inquiry topic">
+                    <button type="button" class="topic-pill is-active" data-topic="Job Opportunity" role="radio" aria-checked="true">Job Opportunity</button>
+                    <button type="button" class="topic-pill" data-topic="Freelance Project" role="radio" aria-checked="false">Freelance Project</button>
+                    <button type="button" class="topic-pill" data-topic="Collaboration" role="radio" aria-checked="false">Collaboration</button>
+                    <button type="button" class="topic-pill" data-topic="Just Saying Hi" role="radio" aria-checked="false">Just Saying Hi</button>
+                  </div>
+                  <input type="hidden" name="topic" id="form-topic" value="Job Opportunity" />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="form-name" class="form-label">Your Name <span class="required">*</span></label>
+                    <input type="text" id="form-name" name="name" class="form-input" placeholder="Jane Doe" required />
+                    <span class="form-error" id="name-error">Please enter your name.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="form-email" class="form-label">Your Email <span class="required">*</span></label>
+                    <input type="email" id="form-email" name="email" class="form-input" placeholder="jane@example.com" required />
+                    <span class="form-error" id="email-error">Please enter a valid email address.</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-message" class="form-label">Message <span class="required">*</span></label>
+                  <textarea id="form-message" name="message" class="form-textarea" rows="4" placeholder="Tell me about your project, timeline, or open role..." required></textarea>
+                  <span class="form-error" id="message-error">Please enter your message.</span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="button button-submit" id="submit-btn">
+                    <span class="btn-text">Send message</span>
+                    <b class="btn-arrow">↗</b>
+                  </button>
+                  <button type="button" class="button button-secondary" id="btn-gmail-compose">
+                    <span>Compose in Gmail</span>
+                    <b>↗</b>
+                  </button>
+                </div>
+
+                <div class="form-status" id="form-status" aria-live="polite" hidden>
+                  <div class="status-icon" id="status-icon">✓</div>
+                  <div class="status-content" id="status-content">
+                    <strong id="status-title">Message sent successfully!</strong>
+                    <p id="status-desc">Thank you! Your message has been sent. I'll get back to you shortly.</p>
+                  </div>
+                  <button type="button" class="status-close" id="status-reset-btn" aria-label="Dismiss message">✕</button>
+                </div>
+              </form>
+            </div>
+          </div>
         </div>
       </section>
     </main>
