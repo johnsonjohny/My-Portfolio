@@ -96,6 +96,6 @@ The site can be deployed to any static hosting provider, including GitHub Pages,
 ## Contact
 
 - Email: johnsonjohnym5@gmail.com
-- Phone: +91 80782 42163
+- Phone: Available upon request
 - WhatsApp: [Message Johnson](https://wa.me/918078242163)
 - LinkedIn: [Connect on LinkedIn](https://linkedin.com/in/johnson-johny104)
